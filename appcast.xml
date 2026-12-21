@@ -4,5 +4,15 @@
     <title>ぎゅっと</title>
     <link>https://raw.githubusercontent.com/Humataro0419/gyutto-updates/main/appcast.xml</link>
     <language>ja</language>
+    <item>
+      <title>ぎゅっと 1.23.0</title>
+      <pubDate>Mon, 21 Dec 2026 09:35:35 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.23.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>英語・中国語（簡体字）・スペイン語・ドイツ語・フランス語で表示できるようになりました（Mac の言語設定に合わせて切り替わります）。</p>]]></description>
+      <description xml:lang="en"><![CDATA[<p>Gyu! now speaks English, Simplified Chinese, Spanish, German and French, following your Mac’s language.</p>]]></description>
+      <enclosure url="https://github.com/Humataro0419/gyutto-updates/releases/download/v1.23.0/Gyutto_1.23.0_Mac.dmg" type="application/octet-stream" sparkle:edSignature="NaLsvJ4ar3jQf6mSYeLjPZLd9ELSyzk/n9QNzxf+EU68FoQkUEBbHUdIN6/WsbzMV6MX6Dq/jFoYdZoe18QQAQ==" length="33264777" />
+    </item>
   </channel>
 </rss>
